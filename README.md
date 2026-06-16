@@ -1,0 +1,1 @@
+# gitops-argocd-declarative-setup-cicd
